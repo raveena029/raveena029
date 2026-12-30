@@ -4,7 +4,7 @@
 
 <p align="center"><em>I solemnly swear that I am up to no good…</em><br/>(Mostly building things. Occasionally glaring at them until they work.)</p>
 
-<p align="center"><a href="#user-content-the-wizard-card">About</a> · <a href="#user-content-the-potions-cupboard">Potions</a> · <a href="#user-content-the-room-of-requirement">Projects</a> · <a href="#user-content-the-games-room">🎮 <b>Games</b></a> · <a href="#user-content-secrets-of-the-castle">Secrets</a> · <a href="#user-content-owl-post">Owl Post</a></p>
+<p align="center"><a href="#user-content-the-wizard-card">About</a> · <a href="#user-content-the-potions-cupboard">Potions</a> · <a href="#user-content-the-room-of-requirement">Projects</a> · <a href="#user-content-the-games-room">🎮 <b>Games</b></a> · <a href="#user-content-the-daily-prophet">Daily Prophet</a> · <a href="#user-content-a-portal-to-earth-029">🕷️ <b>Earth-029</b></a> · <a href="#user-content-owl-post">Owl Post</a></p>
 
 ## The Wizard Card
 
@@ -68,58 +68,15 @@ Five games live in [my arcade](https://raveena029.github.io/). Click a card and 
 
 <p align="center"><sub>Standings as counted by a completely unbiased Ravenclaw. Click the hourglasses to play for points in the arcade.</sub></p>
 
-## Secrets of the Castle
+## The Daily Prophet
 
-<details>
-<summary>🐸 <b>Catch the Chocolate Frog</b>: click the hopping frog (three legends inside)<br/><a name="art-15"><picture><img src="assets/frog-hop.svg" width="100%" alt="A chocolate frog hopping past. Click to catch it." /></picture></a></summary>
-<br/>
+<a name="art-15"><picture><img src="assets/daily-prophet.svg" width="100%" alt="The Daily Prophet, with moving photographs. Search spell finds all (Info-Web). Saathi stands guard. No two neighbours alike (PGC). Queues vanish from Diagon Alley (SNU-Mart). Club rosters found (LogiX Connect)." /></picture></a>
 
-<details><summary>Frog card #1</summary>
+## A Portal to Earth-029
 
-**Ada Lovelace**, Arithmancer. In 1843 she published what is widely called the first computer program, for a machine that was never built.
-</details>
+<a href="https://raveena029.github.io/marvel/"><img src="assets/portal.svg" width="100%" alt="A portal of sparks opens onto Earth-029, my Marvel-themed page. Click to step through." /></a>
 
-<details><summary>Frog card #2</summary>
-
-**Alan Turing**, Master of Ciphers. Imagined the universal computing machine, then helped break Enigma at Bletchley Park.
-</details>
-
-<details><summary>Frog card #3</summary>
-
-**Grace Hopper**, Curse-Breaker. Built one of the first compilers. Her team famously taped a real moth into their logbook: an actual bug.
-</details>
-
-</details>
-
-<details>
-<summary>🚪 <b>Answer the Ravenclaw door knocker</b></summary>
-<br/>
-
-**1.** I call myself again and again, and only stop if someone remembered to tell me when. What am I?
-<details><summary>Answer</summary>
-
-Recursion. Never forget the base case.
-</details>
-
-**2.** Give me a name and I hand you its treasure, without searching the whole vault. What am I?
-<details><summary>Answer</summary>
-
-A hash map. Gringotts wishes it were this quick.
-</details>
-
-**3.** I break your code all night, then vanish the moment you try to watch me. What am I?
-<details><summary>Answer</summary>
-
-A heisenbug. Add one print statement and it apparates away.
-</details>
-
-</details>
-
-<details>
-<summary>🪞 <b>Look into the Mirror of Erised</b></summary>
-<br/>
-<p align="center">A green build. On the very first try. ✅</p>
-</details>
+<p align="center"><sub>Click the portal to visit my Marvel side: snap away bugs, throw a shield and find your hero.</sub></p>
 
 ## Owl Post
 
