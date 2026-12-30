@@ -4,7 +4,7 @@
 
 <p align="center"><em>I solemnly swear that I am up to no good…</em><br/>(Mostly building things. Occasionally glaring at them until they work.)</p>
 
-<p align="center"><a href="#the-wizard-card">About</a> · <a href="#the-potions-cupboard">Potions</a> · <a href="#the-room-of-requirement">Projects</a> · <a href="#the-games-room">🎮 <b>Games</b></a> · <a href="#secrets-of-the-castle">Secrets</a> · <a href="#owl-post">Owl Post</a></p>
+<p align="center"><a href="#user-content-the-wizard-card">About</a> · <a href="#user-content-the-potions-cupboard">Potions</a> · <a href="#user-content-the-room-of-requirement">Projects</a> · <a href="#user-content-the-games-room">🎮 <b>Games</b></a> · <a href="#user-content-secrets-of-the-castle">Secrets</a> · <a href="#user-content-owl-post">Owl Post</a></p>
 
 ## The Wizard Card
 
