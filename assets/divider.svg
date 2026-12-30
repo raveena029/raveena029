@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="36" viewBox="0 0 900 36" role="img" aria-label="A golden snitch zips across the page.">
+<title>A golden snitch zips across the page.</title>
+<defs></defs>
+<style>.wl,.wr{transform-box:fill-box;animation:flap .14s linear infinite alternate}.wl{transform-origin:100% 100%}.wr{transform-origin:0% 100%}@keyframes flap{to{transform:scaleY(.25)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><linearGradient id="rule" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="900" y2="0"><stop offset="0" stop-color="#d4a23c" stop-opacity="0"/><stop offset=".5" stop-color="#d4a23c"/><stop offset="1" stop-color="#d4a23c" stop-opacity="0"/></linearGradient></defs>
+<rect y="17" width="900" height="2" fill="url(#rule)"/>
+<circle r="1.5" fill="#d4a23c" opacity="0.25"><animateMotion dur="8s" begin="-7.64s" repeatCount="indefinite" path="M40 18C200 2 300 34 450 18S700 2 860 18C700 34 600 2 450 18S200 34 40 18Z"/></circle><circle r="2.2" fill="#d4a23c" opacity="0.4"><animateMotion dur="8s" begin="-7.73s" repeatCount="indefinite" path="M40 18C200 2 300 34 450 18S700 2 860 18C700 34 600 2 450 18S200 34 40 18Z"/></circle><circle r="3" fill="#d4a23c" opacity="0.55"><animateMotion dur="8s" begin="-7.82s" repeatCount="indefinite" path="M40 18C200 2 300 34 450 18S700 2 860 18C700 34 600 2 450 18S200 34 40 18Z"/></circle>
+<g><animateMotion dur="8s" repeatCount="indefinite" path="M40 18C200 2 300 34 450 18S700 2 860 18C700 34 600 2 450 18S200 34 40 18Z"/><g transform="scale(0.75)"><g class="wl"><path d="M-7 -2C-18 -20 -36 -24 -46 -18C-38 -16 -40 -12 -30 -11C-33 -7 -26 -6 -20 -6C-21 -2 -13 0 -7 1Z" fill="#fdf1c7" stroke="#b8862f"/></g><g class="wr"><path d="M7 -2C18 -20 36 -24 46 -18C38 -16 40 -12 30 -11C33 -7 26 -6 20 -6C21 -2 13 0 7 1Z" fill="#fdf1c7" stroke="#b8862f"/></g><circle r="10" fill="#e8b53a" stroke="#8a5a12"/><circle cx="-3" cy="-3" r="3" fill="#fff6c9"/></g></g>
+</svg>

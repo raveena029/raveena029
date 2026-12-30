@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="96" viewBox="0 0 900 96" role="img" aria-label="A chocolate frog hops across the page. Catch it before it gets away.">
+<title>A chocolate frog hops across the page. Catch it before it gets away.</title>
+<defs></defs>
+<style>.squash{animation:squash 1s ease-in-out infinite}@keyframes squash{0%,100%{transform:scale(1.2,.75)}30%,70%{transform:scale(.92,1.1)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<path d="M0 93H900" stroke="#b8862f" stroke-width="2" stroke-dasharray="2 10" stroke-linecap="round"/>
+<g><animateMotion dur="8s" begin="-2s" repeatCount="indefinite" path="M-40 80Q20 -6 80 80Q140 -6 200 80Q260 -6 320 80Q380 -6 440 80Q500 -6 560 80Q620 -6 680 80Q740 -6 800 80Q860 -6 920 80"/><g class="squash"><path d="M-20 4q-14 -2 -12 9h14M20 4q14 -2 12 9h-14" fill="#5a2f16"/>
+<ellipse cx="0" cy="0" rx="22" ry="14" fill="#7a421f"/><circle cx="-10" cy="-12" r="8" fill="#7a421f"/><circle cx="10" cy="-12" r="8" fill="#7a421f"/>
+<circle cx="-10" cy="-13" r="3.5" fill="#fff3d1"/><circle cx="10" cy="-13" r="3.5" fill="#fff3d1"/><circle cx="-9" cy="-13" r="1.6" fill="#1b0d05"/><circle cx="11" cy="-13" r="1.6" fill="#1b0d05"/>
+<path d="M-11 2q11 8 22 0" stroke="#3b1c0b" stroke-width="2" fill="none" stroke-linecap="round"/><ellipse cx="-12" cy="-3" rx="6" ry="2.5" fill="#a9673a" opacity=".7"/></g></g>
+</svg>

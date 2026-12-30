@@ -1,0 +1,47 @@
+name: Candlelight Hangman
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  cast:
+    if: startsWith(github.event.issue.title, 'spell|')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Apply the move
+        env:
+          # Untrusted input: passed through the environment, never pasted into the script.
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+          ISSUE_USER: ${{ github.event.issue.user.login }}
+          REPLY_FILE: ${{ runner.temp }}/reply.md
+          NUMBER: ${{ github.event.issue.number }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # Retry from the latest board if another player pushed first.
+          for attempt in 1 2 3 4 5; do
+            git fetch --quiet origin "$GITHUB_REF_NAME"
+            git reset --quiet --hard FETCH_HEAD
+            python3 game/hangman.py
+            git add README.md game/state.json
+            git diff --cached --quiet && exit 0
+            git commit --quiet -m "Hangman move from issue #$NUMBER"
+            git push --quiet origin "HEAD:$GITHUB_REF_NAME" && exit 0
+            sleep $((attempt * 2))
+          done
+          exit 1
+
+      - name: Reply and close
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NUMBER: ${{ github.event.issue.number }}
+        run: |
+          gh issue comment "$NUMBER" --body-file "$RUNNER_TEMP/reply.md"
+          gh issue close "$NUMBER"
