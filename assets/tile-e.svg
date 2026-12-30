@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="96" viewBox="0 0 80 96" role="img" aria-label="E">
+<title>E</title>
+<defs><path id="deco-69" d="M55 -10Q81 -10 100 -28Q118 -47 119 -73V-630Q116 -665 86 -682Q71 -690 55 -690H42V-700H323Q367 -700 400 -707Q433 -714 443 -718V-543H432V-555Q433 -600 406 -628Q380 -655 335 -657H269V-366H428Q465 -367 489 -392Q513 -416 513 -452V-461H522V-230H513V-238Q513 -275 489 -299Q465 -323 429 -324H269V-43H464Q537 -43 586 -85Q636 -127 660 -204H670L623 0H42V-10Z"/></defs>
+<rect x="5" y="5" width="70" height="86" rx="10" fill="#f3e4bd" stroke="#b8862f" stroke-width="4"/><g fill="#2a1c4a" ><use href="#deco-69" transform="translate(23.2 67) scale(0.05000)"/></g>
+</svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="96" viewBox="0 0 80 96" role="img" aria-label="Y">
+<title>Y</title>
+<defs><path id="deco-89" d="M-67 -758Q-51 -759 -16 -759Q18 -759 74 -744Q131 -730 179 -699Q227 -668 267 -624Q341 -542 383 -427Q443 -598 539 -689Q612 -758 700 -758Q704 -758 708 -758V-748Q658 -747 604 -696Q551 -644 511 -571Q471 -498 444 -419Q416 -340 411 -282V-73Q411 -48 430 -29Q448 -10 475 -10H488V0H184V-10H197Q223 -10 242 -28Q260 -47 261 -73V-283Q249 -391 189 -512Q120 -652 34 -711Q-16 -746 -67 -748Z"/></defs>
+<rect x="5" y="5" width="70" height="86" rx="10" fill="#f3e4bd" stroke="#b8862f" stroke-width="4"/><g fill="#2a1c4a" ><use href="#deco-89" transform="translate(23.3 67) scale(0.05000)"/></g>
+</svg>

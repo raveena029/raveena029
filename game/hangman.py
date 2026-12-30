@@ -86,8 +86,11 @@ def apply(state, letter, user):
 
 def render(state):
     word = decode(state["word"])
-    # Regional indicator symbols render as letter tiles; the spaces stop them pairing into flags.
-    tiles = " ".join(chr(0x1F1E6 + ord(c) - ord("A")) if c in state["guessed"] else "🟦" for c in word)
+    # Percentage widths keep the longest word on one line, even on a phone.
+    tiles = "".join(
+        f'<img src="assets/tile-{c.lower()}.svg" width="7%" alt="{c}">' if c in state["guessed"]
+        else '<img src="assets/tile-blank.svg" width="7%" alt="_">'
+        for c in word)
     keys = []
     for letter in string.ascii_uppercase:
         if letter in state["guessed"]:
@@ -99,7 +102,7 @@ def render(state):
     left = LIVES - state["wrong"]
     lines = [
         f'<p align="center"><img src="assets/candles-{state["wrong"]}.svg" width="100%" alt="{left} of {LIVES} candles still lit"></p>',
-        f'<h3 align="center">{tiles}</h3>',
+        f'<p align="center">{tiles}</p>',
         f'<p align="center">Hint: it’s <b>{HINTS[word]}</b> · Round {state["round"]} · Won {state["won"]} · Lost {state["lost"]}</p>',
         f'<p align="center">{rows}</p>',
     ]
