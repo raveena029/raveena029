@@ -84,12 +84,17 @@ def apply(state, letter, user):
     return f"🕯️ A candle goes out: there is no **{letter}**. {left} to go."
 
 
+def picture(src, width, alt):
+    # GitHub turns a bare <img> into a link to the image file; <picture> stops that.
+    return f'<picture><img src="assets/{src}" width="{width}" alt="{alt}"></picture>'
+
+
 def render(state):
     word = decode(state["word"])
     # Percentage widths keep the longest word on one line, even on a phone.
     tiles = "".join(
-        f'<img src="assets/tile-{c.lower()}.svg" width="7%" alt="{c}">' if c in state["guessed"]
-        else '<img src="assets/tile-blank.svg" width="7%" alt="_">'
+        picture(f"tile-{c.lower()}.svg", "7%", c) if c in state["guessed"]
+        else picture("tile-blank.svg", "7%", "_")
         for c in word)
     keys = []
     for letter in string.ascii_uppercase:
@@ -100,8 +105,9 @@ def render(state):
             keys.append(f'<a href="{url}"><b>{letter}</b></a>')
     rows = "<br/><br/>".join("&nbsp;&nbsp;&nbsp;".join(keys[i:i + 13]) for i in (0, 13))
     left = LIVES - state["wrong"]
+    candles = picture(f"candles-{state['wrong']}.svg", "100%", f"{left} of {LIVES} candles still lit")
     lines = [
-        f'<p align="center"><img src="assets/candles-{state["wrong"]}.svg" width="100%" alt="{left} of {LIVES} candles still lit"></p>',
+        f'<p align="center">{candles}</p>',
         f'<p align="center">{tiles}</p>',
         f'<p align="center">Hint: it’s <b>{HINTS[word]}</b> · Round {state["round"]} · Won {state["won"]} · Lost {state["lost"]}</p>',
         f'<p align="center">{rows}</p>',
