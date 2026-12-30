@@ -85,8 +85,9 @@ def apply(state, letter, user):
 
 
 def picture(src, width, alt):
-    # GitHub turns a bare <img> into a link to the image file; <picture> stops that.
-    return f'<picture><img src="assets/{src}" width="{width}" alt="{alt}"></picture>'
+    # GitHub turns a bare <img> into a link to the image file. An <a> with no href
+    # (plus <picture>) is not clickable and stops that.
+    return f'<a name="art"><picture><img src="assets/{src}" width="{width}" alt="{alt}"></picture></a>'
 
 
 def render(state):
